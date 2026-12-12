@@ -1,0 +1,15 @@
+[project]
+name = "spicelint"
+version = "0.1.0"
+description = "Static checks for SPICE netlists: catch singular-matrix bugs before you simulate"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+spicelint = "spicelint.cli:main"
+
+[tool.setuptools]
+packages = ["spicelint"]
