@@ -1,0 +1,6 @@
+bad values
+V1 in 0 5
+R1 in 0 0
+C1 in 0 -1u
+L1 in x
+.end

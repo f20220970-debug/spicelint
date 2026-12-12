@@ -1,0 +1,5 @@
+series current sources
+I1 0 a 1m
+I2 a b 2m
+R1 b 0 1k
+.end

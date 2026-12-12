@@ -1,0 +1,4 @@
+inductor across source
+V1 a 0 1
+L1 a 0 1m
+.end

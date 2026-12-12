@@ -1,0 +1,7 @@
+cap only path
+V1 in 0 5
+R1 in a 1k
+C1 a b 1u
+R2 b c 1k
+C2 c 0 1n
+.end

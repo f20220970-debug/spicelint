@@ -1,0 +1,5 @@
+two sources in parallel
+V1 a 0 5
+V2 a 0 3
+R1 a 0 1k
+.end

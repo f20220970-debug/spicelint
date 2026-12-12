@@ -107,8 +107,9 @@ def check_scope(elements: list[Element], ports: list[str], subckts: dict, scope:
         for a, b in pairs:
             if b < len(e.nodes):
                 dc.union(e.nodes[a], e.nodes[b])
+    no_ground = is_top and "0" not in degree
     for n in degree:
-        if n != "0" and not dc.connected(n, "0"):
+        if not no_ground and n != "0" and not dc.connected(n, "0"):
             out.append(Finding("SL003", "error", _first_line(elements, n),
                                f"node '{n}' has no DC path to ground{where} (only capacitors or current sources reach it)"))
 

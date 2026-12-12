@@ -1,0 +1,5 @@
+dup names
+V1 in 0 5
+R1 in 0 1k
+r1 in 0 2k
+.end
