@@ -1,0 +1,6 @@
+- id: spicelint
+  name: spicelint
+  description: Static checks for SPICE netlists
+  entry: spicelint
+  language: python
+  files: \.(cir|sp|spi|net|spice)$
